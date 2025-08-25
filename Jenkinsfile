@@ -10,7 +10,7 @@ pipeline {
         stage('Build docker image'){
             steps{
                 script{
-                    sh 'docker build -t vish042001/april302025project1:v1 .'
+                    sh 'docker build -t vish042001/april302025project:v1 .'
                 }
             }
         }
